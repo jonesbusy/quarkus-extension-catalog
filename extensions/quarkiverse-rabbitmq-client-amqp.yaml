@@ -1,0 +1,6 @@
+---
+group-id: "io.quarkiverse.rabbitmqclient"
+artifact-id: "quarkus-rabbitmq-client-amqp"
+versions:
+- "3.4.1"
+exclude-versions: []
