@@ -1,0 +1,6 @@
+---
+group-id: "io.quarkiverse.jms"
+artifact-id: "quarkus-jms-spi"
+versions:
+- "0.4.1"
+exclude-versions: []
